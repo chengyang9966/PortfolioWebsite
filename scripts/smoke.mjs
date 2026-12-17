@@ -9,7 +9,7 @@ const mustContain = [
   "Mantiq Launch",
   "Signsbeat",
   "HotelX",
-  "Giv AI Labs",
+  "Mantiq Labs",
   "Arkmind",
   "Vitalz",
   "CelcomDigi",
@@ -33,7 +33,7 @@ const caseStudies = {
 };
 
 const cvHtml = read("cv.html");
-const cvChecks = ["Ong Cheng Yang", "Giv AI Labs", "TechDevX", "CelcomDigi", "IFCA"].filter((text) => !cvHtml.includes(text));
+const cvChecks = ["Ong Cheng Yang", "Mantiq Labs", "TechDevX", "CelcomDigi", "IFCA"].filter((text) => !cvHtml.includes(text));
 
 const failures = [
   ...cvChecks.map((text) => `cv missing: ${text}`),

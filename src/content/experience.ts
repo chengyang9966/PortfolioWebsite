@@ -4,9 +4,9 @@ export const experience: Role[] = [
   {
     start: "Aug 2025",
     end: "Now",
-    title: "Team lead",
-    company: "Giv AI Labs",
-    line: "Leading the team building Mantiq Launch: AI employees, Brand Studio, Market Research and campaigns, plus AI tools for teachers.",
+    title: "Staff software engineer",
+    company: "Mantiq Labs",
+    line: "Building Mantiq Launch (AI employees, Brand Studio, Market Research and campaigns), an AI phone receptionist and AI tools for teachers.",
   },
   {
     start: "2024",

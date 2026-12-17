@@ -65,7 +65,7 @@ export function Contact() {
         <div className="mt-10 grid gap-10 md:mt-14 md:grid-cols-12">
           <div className="md:col-span-7">
             <p className="max-w-[30rem] text-lg text-paper/85">
-              Open to team lead and senior full-stack roles, and to talking through product ideas. Email is the fastest
+              Open to staff and senior engineering roles, and to talking through product ideas. Email is the fastest
               way to reach me.
             </p>
             <Magnetic strength={0.15}>

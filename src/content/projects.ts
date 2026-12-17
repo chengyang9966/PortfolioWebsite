@@ -30,14 +30,14 @@ export const projects: Project[] = [
   {
     slug: "mantiq-launch",
     title: "Mantiq Launch",
-    org: "Giv AI Labs",
+    org: "Mantiq Labs",
     period: "2025 – now",
     year: "2025",
     summary:
       "Describe a business idea once, and Mantiq Launch checks it against the real market, builds the brand and puts a live website behind it.",
-    role: "Team lead",
+    role: "Staff software engineer",
     points: [
-      "Lead the engineering team building the product, from planning through release",
+      "Build the product with the engineering team, from planning through release",
       "Built AI employees: agents scoped to each organisation that work from its synced data and reply within the setup it has configured",
       "Built Brand Studio and Market Research with the team: the inputs that the marketing campaign, the product’s end result, is generated from",
       "Moved authentication to AWS Cognito and services onto ECS",
@@ -54,7 +54,7 @@ export const projects: Project[] = [
     link: { label: "Visit mantiq-launch.com", href: "https://mantiq-launch.com/" },
     caseStudy: {
       overview:
-        "Mantiq Launch takes a founder from an idea to a live business. They describe the idea once; the product validates it against the market, builds the brand and puts a website behind it. I lead the engineering team and work hands-on in the product app and the backend behind it, from AI employees scoped to each organisation to the path from brand and research to a finished marketing campaign. Alongside it, the team builds AI tools for teachers.",
+        "Mantiq Launch takes a founder from an idea to a live business. They describe the idea once; the product validates it against the market, builds the brand and puts a website behind it. I work hands-on in the product app and the backend behind it, from AI employees scoped to each organisation to the path from brand and research to a finished marketing campaign. Alongside it, the team builds AI tools for teachers.",
       sections: [
         {
           heading: "One brief behind 21 tools",
@@ -70,11 +70,11 @@ export const projects: Project[] = [
         },
         {
           heading: "Infrastructure that keeps up",
-          body: "I moved authentication to AWS Cognito and the services onto ECS. That gave the team managed sign-in and containerised deployments we can scale as more founders use the product.",
+          body: "I set up Terraform, moved authentication to AWS Cognito and the services onto ECS. That gave the team managed sign-in and containerised deployments we can scale as more founders use the product.",
         },
         {
-          heading: "Leading the team",
-          body: "I run planning and code review for the engineering team, and work with the business side on what to build next, so the roadmap follows what founders actually need.",
+          heading: "Planning with the business",
+          body: "I take part in planning and code review for the engineering team, and work with the business side on what to build next, so the roadmap follows what founders actually need.",
         },
       ],
       gallery: [

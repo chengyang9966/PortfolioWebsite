@@ -1,8 +1,8 @@
 export const profile = {
   name: "Ong Cheng Yang",
   shortName: "Cheng Yang",
-  role: "Full-stack engineer & team lead",
-  current: { title: "Team lead", company: "Giv AI Labs" },
+  role: "Staff software engineer",
+  current: { title: "Staff software engineer", company: "Mantiq Labs" },
   location: "Kuala Lumpur, Malaysia",
   timeZone: "Asia/Kuala_Lumpur",
   shippingSince: 2020,
