@@ -1,10 +1,10 @@
 // CV content. Rendered at /cv and exported to public/ong-cheng-yang-cv.pdf (`pnpm cv`).
 // Keep facts in step with projects.ts / experience.ts; this file adds the detail a CV needs.
 
-export const cvHeadline = "Senior full-stack engineer, backend-focused · Team lead";
+export const cvHeadline = "Staff software engineer · Full-stack, backend-focused";
 
 export const cvSummary =
-  "Engineer with six years of shipping production software, most of it on the backend: Node.js services, REST and GraphQL APIs, event-driven workflows on queues and webhooks, PostgreSQL and AWS. Team lead at Giv AI Labs, and founder of TechDevX, where I built an OpenID Connect identity provider and a multi-tenant CRM with a WhatsApp AI agent.";
+  "Engineer with six years of shipping production software, most of it on the backend: Node.js services, REST and GraphQL APIs, event-driven workflows on queues and webhooks, PostgreSQL and AWS. Staff software engineer at Mantiq Labs, and founder of TechDevX, where I built an OpenID Connect identity provider and a multi-tenant CRM with a WhatsApp AI agent.";
 
 export const cvSkills = [
   { name: "Backend", items: "Node.js, TypeScript, Express, Fastify, Hono, REST, GraphQL, .NET Core" },
@@ -15,7 +15,7 @@ export const cvSkills = [
   { name: "Data", items: "PostgreSQL, Prisma, multi-tenant data scoping, Redis" },
   {
     name: "Cloud & DevOps",
-    items: "AWS (ECS, Lambda, Cognito, EC2, S3, RDS, CloudFront, CloudWatch), Docker, GitHub Actions CI/CD",
+    items: "AWS (ECS, Lambda, Cognito, EC2, S3, RDS, CloudFront, CloudWatch), Terraform, Docker, GitHub Actions CI/CD",
   },
   { name: "Auth & security", items: "OpenID Connect, OAuth (Google, GitHub, Apple), PKCE, JWT/JWKS, audit logging" },
   { name: "Frontend & mobile", items: "React, Next.js, React Native, Redux Toolkit, Angular" },
@@ -32,16 +32,17 @@ export type CvRole = {
 
 export const cvRoles: CvRole[] = [
   {
-    title: "Team Lead",
-    company: "Giv AI Labs Sdn Bhd",
+    title: "Staff Software Engineer",
+    company: "Mantiq Labs",
     place: "Kuala Lumpur",
     period: "Aug 2025 – Present",
     bullets: [
-      "Lead the engineering team building Mantiq Launch, an AI platform whose 21 tools take founders from an idea to a launched business, and AI tools for teachers.",
+      "Build Mantiq Launch, an AI platform whose 21 tools take founders from an idea to a launched business, and AI tools for businesses and teachers.",
+      "Wrote the call scripts, intake questions and emergency keywords for an AI phone receptionist serving six trades.",
       "Built AI employees: agents scoped to each organisation that work from its synced data and keep responses within the brand and setup it has configured.",
       "Built Brand Studio and Market Research with the team as the inputs the marketing campaign, the product’s end result, is generated from.",
       "Build product features and the backend services behind them in Next.js, TypeScript and Node.js.",
-      "Migrated authentication to AWS Cognito and moved services onto AWS ECS.",
+      "Set up Terraform and migrated infrastructure to AWS: authentication to AWS Cognito, services onto AWS ECS.",
       "Run planning and code review, and work with the business on what to build next.",
     ],
   },
@@ -123,6 +124,7 @@ export const cvProjects = [
 ];
 
 export const cvEducation = [
+  { title: "Marketing Analytics (Coursera)", school: "University of Virginia, USA", year: "2020" },
   {
     title: "Higher Diploma in Financial Technology",
     school: "Letterkenny Institute of Technology, Ireland",

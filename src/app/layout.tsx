@@ -18,7 +18,7 @@ const schibsted = Schibsted_Grotesk({
 });
 
 const description =
-  "Full-stack engineer and team lead in Kuala Lumpur. Building AI products at Giv AI Labs; previously Vitalz, CelcomDigi and IFCA.";
+  "Staff software engineer in Kuala Lumpur. Building AI products at Mantiq Labs; previously Vitalz, CelcomDigi and IFCA.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.site),

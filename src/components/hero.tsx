@@ -96,8 +96,8 @@ export function Hero() {
           <div className="hero-rule h-px bg-line" />
           <div className="grid gap-8 pt-8 md:grid-cols-12">
             <p data-intro-fade className="max-w-[34rem] text-lg leading-relaxed text-paper/90 md:col-span-7 md:text-xl">
-              I’m a full-stack engineer and team lead. For {yearsShipping} years I’ve shipped web, mobile and cloud
-              products. Now I lead the team building{" "}
+              I’m a staff software engineer. For {yearsShipping} years I’ve shipped web, mobile and cloud
+              products. Now I’m building{" "}
               <a
                 href="#work"
                 className="text-paper underline decoration-accent decoration-1 underline-offset-4 hover:decoration-2"
