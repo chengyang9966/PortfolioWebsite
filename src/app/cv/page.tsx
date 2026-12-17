@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { cvEducation, cvHeadline, cvProjects, cvRoles, cvSkills, cvSummary } from "@/content/cv";
 import { profile } from "@/content/profile";
 
+const shareTitle = `${profile.name} — CV`;
+const shareDescription = `${cvHeadline}. ${profile.location}.`;
+
+// Shared as the link to the résumé: a PDF can't carry a link preview, this page can.
 export const metadata: Metadata = {
-  title: `CV — ${profile.name}`,
+  title: shareTitle,
   description: cvSummary,
   robots: { index: false },
+  openGraph: { title: shareTitle, description: shareDescription, type: "profile", url: "/cv" },
+  twitter: { card: "summary_large_image", title: shareTitle, description: shareDescription },
 };
 
 const host = (url: string) => url.replace(/^https?:\/\/(www\.|my\.)?/, "");
@@ -17,6 +24,12 @@ const host = (url: string) => url.replace(/^https?:\/\/(www\.|my\.)?/, "");
 export default function CvPage() {
   return (
     <main className="cv-page">
+      <nav className="cv-toolbar" aria-label="CV">
+        <Link href="/">← {host(profile.site)}</Link>
+        <a href={profile.links.resume} download>
+          Download PDF
+        </a>
+      </nav>
       <article className="cv">
         <header className="cv-header">
           <h1>{profile.name}</h1>

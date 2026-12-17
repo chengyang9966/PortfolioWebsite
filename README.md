@@ -34,6 +34,14 @@ CV_PHONE="+60 ..." pnpm cv             # also cv-private/ong-cheng-yang-cv.pdf f
 
 Re-run and commit the public PDF whenever the CV content changes.
 
+Link previews: share `https://www.chengyangong.com/cv`, not the PDF. A PDF link gets no preview card; `/cv` has its own title, description and image, plus a Download PDF link. Both preview images are screenshots of the built pages:
+
+```bash
+pnpm og    # src/app/opengraph-image.png (home hero) and src/app/cv/opengraph-image.png (CV), 1200×630
+```
+
+Re-run it, then rebuild, whenever the hero or the top of the CV changes.
+
 ## Motion
 
 Primitives live in `src/components/motion/` (smooth scroll, split-text reveal, fade-in, magnetic, cursor, marquee). Everything respects `prefers-reduced-motion`: no preloader, no smooth scroll, no custom cursor, content shown in its final state.
